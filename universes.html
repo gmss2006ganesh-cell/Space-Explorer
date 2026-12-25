@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+  <title>Exploring Universes</title>
+</head>
+<body>
+  <div class="background-container">
+    <div class="scroll">
+  <li><a href="home.html">
+    <img src="logo.jpg" alt="Logo" class="logo">
+    </a></li>
+    <div class="title>">
+    <center><h1>Exploring Universes</h1></center>
+    </div>
+
+  <main>
+    <section>
+      <h2>Multiverse</h2>
+      <div class="multiverse-container">
+        <div class="multiverse">
+          <b><p>The multiverse is a hypothetical group of multiple universes. These universes coexist simultaneously, and each one may have its own set of physical laws and constants.</p></b>
+          <a href="multiverse.html" class="button"><b>Explore More</b></a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Quantumverse</h2>
+      <div class="quantumverse-container">
+        <div class="quantumverse">
+          <b><p>The quantumverse explores the fundamental aspects of quantum mechanics at the cosmological scale. It delves into the nature of reality at the smallest possible levels, challenging our understanding of the universe.</p></b>
+          <a href="quantumverse.html" class="button"><b>Explore More</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+    </div>
+  </div>
+</body>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(to right, #000000, #abffcb);
+  }
+  .background-container {
+  background-image: url('universes.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.background-container {
+  overflow-y: scroll;
+  height: 100vh;
+}
+  .logo {
+  position: absolute;
+  top: 19px; 
+  left: 10px;
+  width: 100px; 
+  height: auto;
+  z-index: 1000; 
+}
+  h1{
+    background-image: linear-gradient(to right, #e9bc78, #aa7277);
+    background-clip: text;
+  }
+
+  main {
+    padding: 2rem;
+  }
+
+  section {
+    margin-bottom: 2rem;
+  }
+
+  h2 {
+    color: #fbcf70
+  }
+
+  p {
+    color: #000000;
+  }
+
+  .button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+
+  .button:hover {
+    background-color: #282828;
+  }
+
+  .multiverse-container,
+  .quantumverse-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .multiverse,
+  .quantumverse{
+    flex: 1;
+    margin: 1rem;
+    padding: 1.5rem;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+  }
+
+  .multiverse:hover,
+  .quantumverse:hover{
+    transform: scale(1.05);
+  }
+</style>
+</html>

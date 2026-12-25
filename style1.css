@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Century Gothic', sans-serif;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+.logo {
+    position: fixed;
+    bottom: 10px; 
+    left: 10px;
+    width: 119px; 
+    height: auto;
+    z-index: 1000; 
+}
+.navigation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+}
+
+.navigation ul {
+    list-style-type: none;
+    padding: 20px;
+}
+
+.navigation li {
+    margin-bottom: 15px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    display: block;
+}
+.content {
+    margin-left: 150px; 
+    padding: 20px;
+}
+
+
+#dark-matter {
+    background: url('darkmatter1.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+#wormholes {
+    background: url('warmhole.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+#Exoplanets {
+    background: url('aliens.avif') no-repeat center center fixed;
+    background-size: cover;
+}
+#avatar{
+    background: url('avatar.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+#Quantum {
+    background: url('quantum2.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+#blackhole{
+    background: url('black\ hole.webp') no-repeat center center fixed;
+    background-size: cover;
+}
+#darkenergy{
+    background: url('darkenergy.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+#fastradio{
+    background: url('frb.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+#Gamma{
+    background: url('grb.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+#dark{
+    background: url('darknebula.png') no-repeat center center fixed;
+    background-size: cover;
+}

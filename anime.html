@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animation Properties Example</title>
+    <style>
+        body {
+            background-color: #f4f4f4;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            position: relative;
+
+            /* Animation Properties */
+            animation-name: moveBox;
+            animation-duration: 4s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 1s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            animation-fill-mode: forwards;
+        }
+
+        /* Keyframes */
+        @keyframes moveBox {
+            0% {
+                left: 0px;
+                background-color: red;
+                border-radius: 0%;
+            }
+            50% {
+                left: 200px;
+                background-color: blue;
+                border-radius: 25%;
+            }
+            100% {
+                left: 400px;
+                background-color: green;
+                border-radius: 50%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS Animation Example</h2>
+    <div class="box"></div>
+
+</body>
+</html>

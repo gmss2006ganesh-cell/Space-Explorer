@@ -1,0 +1,124 @@
+<html>
+    <head>
+        <title>SPACE EXPLORER</title>
+    </head>
+    <body>
+        <audio autoplay loop>
+            <source src="Interstellar-Theme.mp3" type="audio/mp3">
+        </audio>
+        <video autoplay loop muted plays-inline class="back-video">
+            <source src="image/star.mp4" type="video/mp4">
+        </video>
+        <header>
+            <div class="menu-bar">
+                <ul>
+                    <li class="active"><a href="history.html">History</a></li>
+                    <li class="active"><a>Explore</a>
+                        <div class="sub-menu-1">
+                            <ul>
+                                <li><a href="stars.html">STARS</a>
+                                <li><a href="blackhole.html">BLACK HOLES</a>
+                                    <li><a href="galaxies.html">GALAXIES</a>
+                                        <li><a href="universes.html">UNIVERSES</a>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="active"><a href="universemap.html">Universe Map</a></li>
+                    <li class="active"><a href="solarsystem.html">Solar System</a></li>
+                    <li class="active"><a href="spaceagencies.html">Space Agencies</a></li>
+                    <li class="active"><a href="mysteries.html">Mystery Things</a></li>
+                    </a></li>
+                </ul>
+            </div>
+            <div class="title">
+                <h1>SPACE EXPLORER</h1>
+            </div>
+</header>
+    </body>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    font-family:Century Gothic;
+}
+ul{
+    text-align: centre;
+    list-style-type: none;
+    padding: 20px 0;
+}
+
+ul li{
+    display: inline-block;
+    margin-right: 20px;
+}
+ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    padding: 5px 20px;
+    border: 1px solid transparent;
+    transition: 0.6s ease;
+}
+ul li a:hover{
+    background-color: #fff;
+    color: #000;
+}
+.menu-bar{
+    text-align: absolute;
+}
+.menu-bar .fa{
+    margin-right: 8px;
+}
+
+.sub-menu-1{
+    display:none;
+}
+
+.menu-bar ul li:hover .sub-menu-1 {
+    display: block;
+    position: absolute;
+    margin-top: 1px;
+    margin-left: -1px;
+}
+
+.menu-bar ul li:hover .sub-menu-1 ul{
+    display: block;
+    margin: 10px;
+}
+.menu-bar ul li:hover .sub-menu-1 ul li{
+    width: 150px;
+    padding: 10px;
+    background: transparent;
+    border-radius: 0;
+    text-align: left;
+}
+.menu-bar ul li:hover .sub-menu-1 ul li:last-child{
+    border-bottom: none;
+}
+.title{
+    background-image: linear-gradient(to right, #7ef1fd, #ddeeff);
+    background-clip: text;
+    color: transparent;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-family: century Gothic;
+}
+.title h1{
+    font-size: 80px;
+}
+    .back-video{
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        z-index: -1;
+    }
+    @media (min-aspect-ratio: 16/9) {
+        .back-video{
+            width: 100%;
+            height: auto;
+        }
+        
+    }
+    </style>
+    </html>
